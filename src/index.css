@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #15157d;
+  --color-primary-container: #2e3192;
+  --color-primary-fixed: #e1e0ff;
+  --color-primary-fixed-dim: #c0c1ff;
+  
+  --color-secondary: #006e2a;
+  --color-secondary-container: #5cfd80;
+  --color-secondary-fixed: #69ff87;
+  
+  --color-tertiary: #705d00;
+  --color-tertiary-container: #c9a900;
+  --color-tertiary-fixed: #ffe170;
+  
+  --color-surface: #fcf8ff;
+  --color-surface-dim: #dbd9e1;
+  --color-surface-bright: #fcf8ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f2fb;
+  --color-surface-container: #f0ecf5;
+  --color-surface-container-high: #eae7f0;
+  --color-surface-container-highest: #e4e1ea;
+  
+  --color-on-surface: #1b1b21;
+  --color-on-surface-variant: #464652;
+  --color-outline: #777683;
+  --color-outline-variant: #c7c5d4;
+  
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+}
+
+@layer base {
+  body {
+    @apply bg-surface font-body text-on-surface antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.academic-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
+}
+
+.glass {
+  @apply bg-surface/80 backdrop-blur-xl;
+}
